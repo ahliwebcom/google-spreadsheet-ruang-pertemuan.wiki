@@ -14,7 +14,7 @@ Informasi disini menggunakan Bahasa Indonesia
 2. data yang ditambahkan cukup pada sheet Data
 3. sheet Analisis dan Grafik otomatis akan terupdate
 
-Penggunaan
+### Penggunaan
 1. silahkan membagi tautan (link) untuk diakses secara publik sebagai pengumuman
 2. apabila data jadwal pesanan belum masuk bisa minta Admin untuk memasukkan atau memperbaiki
 
